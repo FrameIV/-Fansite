@@ -1,0 +1,83 @@
+.info img{
+    width: 90%;
+    height: auto;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 40px;
+    border-radius: 5%; /*ปรับมุมขอบรูปให้โค้ง*/
+    object-fit: cover; 
+}
+.abc h1{
+    font-size: 500%;
+    text-align: center;
+}
+
+.Archer img{
+    width: 70%;
+    height: auto;
+     object-fit: cover;
+    margin-right: 0%;
+    margin-left: 30.5%;
+}
+
+/*ปุ่ม*/
+.abcd{
+    position: absolute;
+    top: 930px;      /* ปรับขึ้น-ลง */
+    left: 100px;     /* ปรับซ้าย-ขวา */
+    text-align: left;
+}
+.abcd h1{
+    font-size: 60px;
+    color: rgb(0, 0, 0);
+    margin-bottom: 20px;
+}
+.button{
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: #ff1717;
+    color: white;
+    text-decoration: none;
+    border-radius: 15px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/*หน้า2*/
+/* กล่องของแต่ละสกิล */
+.skill-box{
+    width: 800px;
+    margin: 50px auto;
+    padding: 25px;
+    background: #dedddd;
+    border-radius: 15px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+/* หัวข้อ */
+.skill-box h1{
+    margin-bottom: 20px;
+    font-size: 36px;
+}
+
+/* รูป */
+.skill-box img{
+    width: 500px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+/* เนื้อหา */
+.skill-box p1,p2,p3,p4,p5{
+    width: 90%;
+    font-size: 20px;
+    line-height: 1.8;
+    text-align: justify;
+}
